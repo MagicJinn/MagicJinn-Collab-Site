@@ -47,7 +47,7 @@ const meteors = [{
     link: "https://twitch.tv/magicjinn"
   }, {
     image: p + "instagram-logo.png",
-    link: "https://instagram.com/manderinjo"
+    link: "https://instagram.com/magicjinn"
   }
   // Add more meteor objects as needed
 ];
